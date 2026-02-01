@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+}
+
+
+.navbar {
+    background: #003366;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    background: #0055aa;
+}
+
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    background: white;
+    top: 40px;
+    min-width: 150px;
+}
+
+.dropdown-menu li a {
+    color: #003366;
+    display: block;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+
+.section, .intro {
+    padding: 40px 20px;
+}
+
+.intro {
+    background: #f4f4f4;
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+}
+
+
+.card-container {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background: #eaeaea;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+}
+
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+}
+
+
+.notice {
+    background: #ffeb3b;
+    padding: 15px;
+    margin: 15px 0;
+    position: sticky;
+    top: 70px;
+}
+
+
+.display-box {
+    padding: 20px;
+    margin: 10px 0;
+    background: #ddd;
+}
+
+.hidden-box {
+    background: #bbb;
+}
+
+
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+@media (max-width: 768px) {
+    .card-container {
+        flex-direction: column;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        flex-direction: column;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .hidden-box {
+        display: none;
+    }
+}
